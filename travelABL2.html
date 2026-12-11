@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India - Travel and Tourism</title>
+    <link rel="stylesheet" href="travelABL2.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <h1>Explore India</h1>
+        <p>Discover beautiful places in India</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#video">Video</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-text">
+            <h2>Plan Your Next Trip</h2>
+            <p>Visit new places, enjoy nature and make happy memories.</p>
+            <a class="main-button" href="#destinations">Explore Places</a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <h2 class="section-title">Popular Destinations</h2>
+        <p class="intro">Here are some popular places to visit in India.</p>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80" alt="Taj Mahal">
+                <h3>Agra</h3>
+                <p>Visit the famous Taj Mahal and learn about its history.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80" alt="Kerala">
+                <h3>Kerala</h3>
+                <p>Enjoy green landscapes, beaches and beautiful backwaters.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Goa Beach">
+                <h3>Goa</h3>
+                <p>Spend time at the beaches and explore local food and markets.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="light-section">
+        <h2 class="section-title">Travel Packages</h2>
+        <p class="intro">These are sample packages for our visitors.</p>
+
+        <div class="card-container">
+
+            <div class="package-card">
+                <h3>Agra Trip</h3>
+                <p>2 Days / 1 Night</p>
+                <h3>₹3,500</h3>
+                <p>Includes sightseeing and hotel stay.</p>
+            </div>
+
+            <div class="package-card">
+                <h3>Kerala Trip</h3>
+                <p>4 Days / 3 Nights</p>
+                <h3>₹8,500</h3>
+                <p>Includes local sightseeing and backwater visit.</p>
+            </div>
+
+            <div class="package-card">
+                <h3>Goa Trip</h3>
+                <p>3 Days / 2 Nights</p>
+                <h3>₹6,000</h3>
+                <p>Includes beach visits and hotel stay.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="intro">A few views from different parts of India.</p>
+
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80" alt="Jaipur Palace">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Mountain View">
+
+            <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80" alt="Indian Architecture">
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="light-section">
+        <h2 class="section-title">Travel Video</h2>
+        <p class="intro">Watch this video about travelling in India.</p>
+
+        <div class="video-box">
+            <iframe
+                src="c:\Users\DHEERAJ\Downloads\gemini_generated_video_dccc7570.mp4"
+                title="India Travel Video"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Us</h2>
+
+        <p class="about-text">
+            Explore India is a travel and tourism website created
+            to provide information about popular tourist places.
+            Visitors can explore destinations, view travel packages
+            and enjoy beautiful photographs of India.
+
+            HYDERABAD, TELANGANA, INDIA 
+            phone: +91 184885335 | email: info@exploreindia.com
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="light-section">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="intro">Fill in the form for travel enquiries.</p>
+
+        <form class="contact-form" action="#" method="get">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label for="place">Place You Want to Visit</label>
+            <select id="place" name="place">
+                <option value="">Select a destination</option>
+                <option value="Agra">Agra</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Goa">Goa</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p class="form-note">
+            Note: This is a form.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ALL RIGHTS RESERVED</p>
+    </footer>
+
+</body>
+</html>
